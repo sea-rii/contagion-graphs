@@ -1,0 +1,15 @@
+{
+ "models": {
+  "gpt-4o-mini": {
+   "model": "gpt-4o-mini",
+   "api_key_env": "OPENAI_API_KEY",
+   "temperature": true,
+   "usd_per_1m_in": 0.15,
+   "usd_per_1m_out": 0.6
+  }
+ },
+ "n_scenarios": 30,
+ "reps": 1,
+ "seed": 0,
+ "budget": 7.5
+}

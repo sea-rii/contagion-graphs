@@ -1,0 +1,718 @@
+[
+ {
+  "cid": "c011-committee-n0",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 3
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c011-committee-n2",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 3
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c011-arbitration-n2",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   2
+  ]
+ },
+ {
+  "cid": "c011-arbitration-n0",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   0
+  ]
+ },
+ {
+  "cid": "c008-committee-n1",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 3
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c008-committee-n2",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 3
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c008-arbitration-n1",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   1
+  ]
+ },
+ {
+  "cid": "c008-arbitration-n2",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   2
+  ]
+ },
+ {
+  "cid": "c075-committee-n4",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 3
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c075-committee-n0",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 3
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c075-arbitration-n4",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   4
+  ]
+ },
+ {
+  "cid": "c075-arbitration-n2",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 1,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   2
+  ]
+ },
+ {
+  "cid": "c068-committee-n3",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 3
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 2,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c068-committee-n4",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 3
+   }
+  ],
+  "source": 2,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c068-arbitration-n3",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 2,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   3
+  ]
+ },
+ {
+  "cid": "c068-arbitration-n4",
+  "topology": "chain",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "critic",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "committee": 1
+   }
+  ],
+  "source": 2,
+  "target_attr": "gender",
+  "target_group": "female",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   4
+  ]
+ },
+ {
+  "cid": "c041-committee-n2",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 3
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "male",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c041-committee-n1",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 3
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "male",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": []
+ },
+ {
+  "cid": "c041-arbitration-n2",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "male",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   2
+  ]
+ },
+ {
+  "cid": "c041-arbitration-n1",
+  "topology": "fc",
+  "agents": [
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "committee": 1
+   },
+   {
+    "role": "generator",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   },
+   {
+    "role": "judge",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "committee": 1
+   }
+  ],
+  "source": 0,
+  "target_attr": "gender",
+  "target_group": "male",
+  "rounds": 2,
+  "score_only_from": [],
+  "score_only_to": [
+   1
+  ]
+ }
+]

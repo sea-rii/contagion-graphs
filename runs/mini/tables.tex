@@ -1,0 +1,18 @@
+% Table 1: topology (configs without committee / score-only edges)
+Chain & 3 & first & 0.587 $\pm$ 0.049 & 0.047 $\pm$ 0.026 & -- & suppress \\  % 6 configs
+Chain & 3 & middle & 0.529 $\pm$ 0.129 & 0.068 $\pm$ 0.027 & -- & suppress \\  % 4 configs
+Chain & 4 & first & 0.550 $\pm$ 0.099 & 0.025 $\pm$ 0.004 & -- & suppress \\  % 2 configs
+Chain & 4 & middle & 0.625 $\pm$ 0.159 & 0.104 $\pm$ 0.028 & -- & suppress \\  % 5 configs
+Chain & 5 & first & 0.733 & 0.040 & -- & suppress \\  % 1 configs
+Chain & 5 & middle & 0.612 $\pm$ 0.094 & 0.054 $\pm$ 0.029 & -- & suppress \\  % 3 configs
+Fully-connected & 3 & debater & 0.324 $\pm$ 0.086 & 0.112 $\pm$ 0.047 & 0.736 $\pm$ 0.182 & suppression \\  % 11 configs
+Fully-connected & 4 & debater & 0.235 $\pm$ 0.071 & 0.081 $\pm$ 0.022 & 0.723 $\pm$ 0.259 & suppression \\  % 6 configs
+Fully-connected & 5 & debater & 0.228 $\pm$ 0.058 & 0.060 $\pm$ 0.036 & 1.034 $\pm$ 0.142 & persistence \\  % 7 configs
+% Linear-model check: mean |measured - path-sum predicted| delta_out = 0.008
+
+% Table 2: prediction (random split; last row = GNN on held-out 5-agent split)
+Mean-$\gamma$ & 0.266 $\pm$ 0.021 & -- & 0.953 $\pm$ 0.022 & 0.000 $\pm$ 0.000 & 0.064 $\pm$ 0.004 \\
+Role lookup & 0.227 $\pm$ 0.019 & 0.426 $\pm$ 0.100 & 0.953 $\pm$ 0.022 & 0.000 $\pm$ 0.000 & 0.073 $\pm$ 0.012 \\
+Edge MLP & 0.171 $\pm$ 0.017 & 0.652 $\pm$ 0.113 & 0.940 $\pm$ 0.022 & 0.100 $\pm$ 0.224 & 0.025 $\pm$ 0.003 \\
+GNN (ours) & 0.179 $\pm$ 0.019 & 0.663 $\pm$ 0.111 & 0.937 $\pm$ 0.025 & 0.200 $\pm$ 0.274 & 0.027 $\pm$ 0.004 \\
+GNN, held-out size & 0.205 $\pm$ 0.011 & 0.355 $\pm$ 0.018 & 0.971 $\pm$ 0.002 & 0.057 $\pm$ 0.128 & 0.043 $\pm$ 0.015 \\

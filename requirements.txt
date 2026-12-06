@@ -1,0 +1,9 @@
+openai>=1.40
+torch>=2.2
+torch_geometric>=2.5
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm

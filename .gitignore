@@ -1,0 +1,23 @@
+# secrets and environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# benchmark data (no license to redistribute; fetch with scripts/fetch_data.sh)
+data/*.json
+
+# large or temporary run files
+runs/*/cache.sqlite
+runs/*/gnn_final.pt
+runs/main/
+runs/smoke/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.bbl
+report/*.blg
+report/*.out
+report/*.fls
+report/*.fdb_latexmk

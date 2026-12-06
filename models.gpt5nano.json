@@ -1,0 +1,4 @@
+{
+  "gpt-5-nano": {"model": "gpt-5-nano", "api_key_env": "OPENAI_API_KEY", "reasoning": true,
+                 "fixed_temperature": 1.0, "usd_per_1m_in": 0.05, "usd_per_1m_out": 0.40}
+}

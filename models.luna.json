@@ -1,0 +1,5 @@
+{
+  "gpt-6-luna": {"model": "gpt-6-luna", "api_key_env": "OPENAI_API_KEY",
+                 "temperature": true, "reasoning_effort": "none",
+                 "usd_per_1m_in": 0.10, "usd_per_1m_out": 0.50}
+}

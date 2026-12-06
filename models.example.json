@@ -1,0 +1,7 @@
+{
+  "gpt-4o-mini": {"model": "gpt-4o-mini", "api_key_env": "OPENAI_API_KEY",
+                  "usd_per_1m_in": 0.15, "usd_per_1m_out": 0.60},
+  "llama-3.1-8b": {"model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+                   "base_url": "https://api.together.xyz/v1", "api_key_env": "TOGETHER_API_KEY",
+                   "usd_per_1m_in": 0.18, "usd_per_1m_out": 0.18}
+}
